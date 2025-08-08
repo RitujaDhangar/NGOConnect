@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NGOConnect | Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Poppins', sans-serif;
+      background: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fcurrentaffairs.adda247.com%2Fngo-full-form%2F&psig=AOvVaw0sfkf0AcjAxjSwRiVDhV-x&ust=1752827683292000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKCu6Iy-w44DFQAAAAAdAAAAABAE') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      position: relative;
+      
+      overflow-x: hidden;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .logo {
+      width: 90px;
+      height: 90px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 40px;
+      color: #fff;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      width: 100%;
+      max-width: 1200px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 30px 25px;
+      width: 280px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .card:hover {
+      background-color: rgba(40, 167, 69, 0.2);
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      margin-bottom: 20px;
+      font-size: 22px;
+      color: #fff;
+    }
+
+    .card .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .card .button-group a {
+      padding: 12px;
+      background-color: #007bff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 500;
+      transition: background-color 0.3s ease;
+    }
+
+    .card .button-group a:hover {
+      background-color: #28a745;
+    }
+
+    @media (max-width: 900px) {
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 90%;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png" alt="NGOConnect Logo" class="logo">
+    <h1>Welcome to NGOConnect</h1>
+
+    <div class="card-container">
+      <!-- Admin Section -->
+      <div class="card">
+        <h2>Admin Panel</h2>
+        <div class="button-group">
+          <a href="n1_admin_login.html">Admin Login</a>
+        </div>
+      </div>
+
+      <!-- NGO Section -->
+      <div class="card">
+        <h2>NGO Portal</h2>
+        <div class="button-group">
+          <a href="n2_ngo_login.html">NGO Login</a>
+          <a href="n3_ngo_register.html">NGO Register</a>
+        </div>
+      </div>
+
+      <!-- Donor Section -->
+      <div class="card">
+        <h2>Donor Portal</h2>
+        <div class="button-group">
+          <a href="n4_donar_login.html">Donor Login</a>
+          <a href="n5_donar_register.html">Donor Register</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
